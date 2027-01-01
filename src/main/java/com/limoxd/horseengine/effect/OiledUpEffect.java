@@ -39,7 +39,7 @@ public class OiledUpEffect extends MobEffect {
 
     @Override
     public void onEffectAdded(LivingEntity entity, int amplifier) {
-        entity.playSound(HorseEngineSoundEvent.CAR_ENGINE_START.get(), 1.4f, 1.0f);
+        entity.playSound(HorseEngineSoundEvent.CAR_ENGINE_START.get(), 1.8f, 1.0f);
         super.onEffectAdded(entity, amplifier);
     }
 
