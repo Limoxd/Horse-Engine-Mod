@@ -2,6 +2,7 @@ package com.limoxd.horseengine;
 
 import com.limoxd.horseengine.effect.ModEffects;
 import com.limoxd.horseengine.events.HorseInteractingEvent;
+import com.limoxd.horseengine.util.HorseEngineSoundEvent;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -33,6 +34,7 @@ public class HorseEngines {
         NeoForge.EVENT_BUS.register(this);
 
         ModEffects.register(modEventBus);
+        HorseEngineSoundEvent.register((modEventBus));
     }
 
     private void commonSetup(FMLCommonSetupEvent event) {

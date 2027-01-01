@@ -1,3 +1,5 @@
 {
-"effect.horse_engines.oiled_up": "Oiled Up"
+"effect.horse_engines.oiled_up": "Oiled Up",
+
+  "sounds.horse_engine.car_engine_start": "brr brrr brr"
 }
