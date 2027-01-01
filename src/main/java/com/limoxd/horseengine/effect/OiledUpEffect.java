@@ -2,8 +2,6 @@ package com.limoxd.horseengine.effect;
 
 import com.limoxd.horseengine.util.HorseEngineSoundEvent;
 import net.minecraft.core.particles.ParticleTypes;
-import net.minecraft.sounds.SoundEvent;
-import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.effect.MobEffectCategory;
 import net.minecraft.world.entity.LivingEntity;
@@ -38,11 +36,10 @@ public class OiledUpEffect extends MobEffect {
     public boolean shouldApplyEffectTickThisTick(int duration, int amplifier) {return true;}
 
     @Override
-    public void onEffectAdded(LivingEntity entity, int amplifier) {
-        entity.playSound(HorseEngineSoundEvent.CAR_ENGINE_START.get(), 1.8f, 1.0f);
-        super.onEffectAdded(entity, amplifier);
-    }
+    public void onEffectAdded(LivingEntity entity, int amplifier) {super.onEffectAdded(entity, amplifier);}
 
     @Override
-    public void onEffectStarted(LivingEntity entity, int amplifier) {}
+    public void onEffectStarted(LivingEntity entity, int amplifier) {
+        entity.playSound(HorseEngineSoundEvent.CAR_ENGINE_START.get(), 1.8f, 1.0f);
+    }
 }
